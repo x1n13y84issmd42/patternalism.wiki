@@ -1,0 +1,1 @@
+The kind of logging that is closely related to specific domain entities - database records or operations.
