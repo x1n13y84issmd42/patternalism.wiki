@@ -1,1 +1,3 @@
 The kind of logging that is closely related to specific domain entities - database records or operations.
+
+When we want to have a detailed insight into a specific entity, how it was created and changed, we might find the regular stdout logging too hard to manage, especially in heavily loaded distributed systems, producing millions log and data records every day. In this case we can keep the important logs in the database, with a reference to a domain object they are related to.
